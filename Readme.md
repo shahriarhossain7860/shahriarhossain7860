@@ -1,74 +1,158 @@
-# Hey, I'm Sharif Shahriar Hossain 👋
 
-### Flutter Software Engineer | Building Beautiful & Scalable Mobile Apps
+# Hi, I'm Sharif Shahriar Hossain 👋
 
-I'm a Computer Science and Engineering graduate passionate about building high-quality, scalable, and user-focused mobile applications with **Flutter and Dart**.
+### Flutter Software Engineer | Mobile Application Developer
 
-I specialize in developing cross-platform iOS and Android applications, transforming ideas and UI/UX designs into production-ready products through clean code, maintainable architecture, seamless API integration, and thoughtful user experiences.
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=shahriarhossain7860&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
-I enjoy solving real-world engineering challenges, integrating AI-powered features, and collaborating with teams to build software that makes a difference.
+I'm a Computer Science and Engineering graduate passionate about building scalable, high-performance, and user-focused mobile applications.
 
-### 🚀 What I Do
+I specialize in **Flutter and Dart**, developing cross-platform applications for iOS and Android. I enjoy transforming ideas and UI/UX designs into production-ready applications through clean architecture, efficient state management, and seamless API integration.
 
-- 📱 **Flutter Development:** Cross-platform mobile applications for iOS and Android.
-- 🏗️ **Clean Architecture:** Maintainable, scalable, and well-structured Flutter applications.
-- 🔥 **Firebase & Supabase:** Authentication, database integration, push notifications, and real-time features.
-- 🔗 **REST API Integration:** Secure authentication flows, API communication, and data management.
-- 🤖 **AI Integration:** AI-powered features, intelligent chat experiences, and LLM API integration.
-- 🎨 **UI Implementation:** Responsive, pixel-perfect interfaces from Figma designs.
-- ⚡ **Performance Optimization:** Debugging, efficient state management, and smooth application experiences.
-- 🚢 **App Deployment:** Testing, release preparation, and publishing apps to Google Play and the Apple App Store.
+I also have experience integrating AI-powered features, working with backend services, and publishing applications to Google Play and Apple App Store.
 
-### 🛠️ Tech Stack
+---
 
-**Languages & Frameworks**
-- Dart
-- Flutter
+## 👨‍💻 About Me
 
-**State Management & Navigation**
+- 🎓 Computer Science & Engineering Graduate
+- 🏆 Qualified for the ICPC Dhaka Regional Contest
+- 📱 Specialized in Flutter Mobile Application Development
+- 🤖 Interested in AI-powered application development
+- 🔥 Experienced with Firebase, Supabase, and REST APIs
+- 🚀 Experienced in Google Play Store and Apple App Store publishing
+- 🤝 Enjoy collaborating with cross-functional development teams
+- 🌍 Based in Bangladesh
+
+---
+
+## 🛠️ Tech Stack & Skills
+
+### Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart" />
+</p>
+
+### State Management & Architecture
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase" />
+</p>
+
 - Riverpod
 - Provider
 - GetX
 - GoRouter
+- Clean Architecture
 
-**Backend & APIs**
-- Firebase
-- Supabase
-- REST APIs
+### Backend & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase,supabase,nodejs,python" />
+</p>
+
+- REST API Integration
 - JSON Serialization
-- AI API Integration
+- Authentication & Authorization
+- Real-time Data Integration
+- Firebase Cloud Messaging
 
-**Development Tools**
-- Git & GitHub
-- VS Code
-- Android Studio
+### Tools & Development Environment
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman" />
+</p>
+
 - Xcode
+- Android Studio
 - Postman
 - Figma
 
-### 🎯 My Goals
+---
 
-- Build reliable and scalable Flutter applications.
-- Write clean, reusable, and maintainable code.
-- Explore AI-powered mobile product development.
-- Continuously improve my software engineering and problem-solving skills.
-- Contribute to meaningful projects and collaborate with talented developers.
+## 💼 Experience & Engineering
 
-  ### 🌐 Portfolio
+My development experience includes:
 
-Explore my portfolio to learn more about my work, technical skills, and software development projects.
-
-🚀 **[Visit My Portfolio](https://sharif-portfolio-web.vercel.app)**
-
-   
-
-### 🤝 Let's Connect
-
-I'm always interested in connecting with developers, collaborating on exciting projects, and exploring new opportunities in Flutter development.
-
-- 💻 GitHub: [@shahriarhossain7860](https://github.com/shahriarhossain7860)
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/sharif-shahriar-hossain/)
+- Building cross-platform mobile applications using Flutter.
+- Implementing responsive and pixel-perfect UI from Figma designs.
+- Integrating REST APIs and third-party services.
+- Implementing authentication and real-time features.
+- Integrating AI-powered functionality using LLM APIs.
+- Managing application state with Riverpod and other state management solutions.
+- Debugging, optimizing, and maintaining production applications.
+- Preparing and publishing Android and iOS applications.
+- Collaborating with designers, frontend engineers, and backend engineers.
 
 ---
 
-*Turning ideas into impactful mobile experiences with Flutter and Dart.*
+## 🚀 Featured Projects
+
+### 📱 Preachly AI
+AI-powered Christian learning application.
+
+**Technologies:** React Native, Expo, Zustand, Python Django, AI APIs, REST APIs, In-App Purchases.
+
+### 🍔 TikaFood
+Food delivery application with real-time order tracking.
+
+**Technologies:** Mobile Development, REST API Integration, Live Tracking.
+
+### 🐦 Babol Bird Shooter
+Android casual gaming application.
+
+**Technologies:** Flutter, Dart, Firebase, Google Play Console.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shahriarhossain7860&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahriarhossain7860&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shahriarhossain7860&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🎯 Currently Focused On
+
+- Building scalable Flutter applications.
+- Exploring AI-powered mobile experiences.
+- Improving application architecture and performance.
+- Learning advanced backend and API integration techniques.
+- Developing production-ready software products.
+
+---
+
+## 🌐 Portfolio
+
+Explore my portfolio to learn more about my projects and development experience.
+
+🚀 **[Visit My Portfolio](https://sharif-portfolio-web.vercel.app)**
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to professional opportunities, interesting projects, and collaboration with developers around the world.
+
+<p align="left">
+  <a href="https://github.com/shahriarhossain7860">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sharif-shahriar-hossain/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://sharif-portfolio-web.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building meaningful digital experiences, one application at a time.</i>
+</p>
