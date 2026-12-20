@@ -27,6 +27,10 @@ Building responsive, reliable, and user-focused mobile applications with Flutter
 
 ---
 
+### 👁️ Profile Views
+
+![](https://komarev.com/ghpvc/?username=shahriarhossain7860&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
+
 ## 👨‍💻 About Me
 
 I'm a Flutter-focused Mobile Application Developer passionate about building responsive, reliable, and user-friendly mobile applications.
